@@ -1,4 +1,4 @@
-# VerseMesh 🛰️
+# VerseOpspace 🛰️
 
 **Decentralized, server-less P2P Overlay & Tactical Network for Star Citizen.**
 
